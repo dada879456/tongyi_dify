@@ -102,7 +102,7 @@ See `requirements.txt` for the complete list of dependencies.
 
 ## Version
 
-Current version: 0.1.3
+Current version: 0.1
 
 ## Contributing
 
