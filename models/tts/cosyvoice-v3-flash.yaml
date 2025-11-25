@@ -1,0 +1,26 @@
+model: cosyvoice-v3-flash
+model_type: tts
+model_properties:
+  engine: cosyvoice
+  remote_model: cosyvoice-v3-flash
+  default_voice: longxiaochun_flash
+  sample_rate: 24000
+  voices:
+    - mode: "longxiaochun_flash"
+      name: "龙小春（极速女声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaoyu_flash"
+      name: "龙小宇（极速男声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaomei_flash"
+      name: "龙小美（极速女声）"
+      language: ["zh-Hans"]
+  word_limit: 2000
+  audio_type: "wav"
+  max_workers: 5
+pricing:
+  input: '1'
+  output: '0'
+  unit: '0.0001'
+  currency: RMB
+

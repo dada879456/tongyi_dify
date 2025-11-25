@@ -1,0 +1,32 @@
+model: cosyvoice-v3-plus
+model_type: tts
+model_properties:
+  engine: cosyvoice
+  remote_model: cosyvoice-v3-plus
+  default_voice: longxiaochun_v3
+  sample_rate: 24000
+  voices:
+    - mode: "longxiaochun_v3"
+      name: "龙小春（通用女声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaoyu_v3"
+      name: "龙小宇（通用男声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaomei_v3"
+      name: "龙小美（客服女声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaogang_v3"
+      name: "龙小钢（新闻男声）"
+      language: ["zh-Hans"]
+    - mode: "longxiaotong_v3"
+      name: "龙小童（童声）"
+      language: ["zh-Hans"]
+  word_limit: 2000
+  audio_type: "wav"
+  max_workers: 5
+pricing:
+  input: '2'
+  output: '0'
+  unit: '0.0001'
+  currency: RMB
+
